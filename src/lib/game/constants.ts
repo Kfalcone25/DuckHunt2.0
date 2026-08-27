@@ -1,0 +1,9 @@
+export const GAME_WIDTH = 1100;
+export const GAME_HEIGHT = 700;
+export const ROUND_LENGTH_MS = 30000;
+export const INITIAL_LIVES = 3;
+export const MAX_AMMO = 6;
+export const RELOAD_MS = 900;
+export const SPAWN_EVERY_MS = 900;
+export const MAX_DUCKS = 4;
+export const BEST_SCORE_KEY = "duck-hunt-best-score";
